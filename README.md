@@ -1,2 +1,3 @@
-# watchlist
-Meine Watchlist – Handy-App
+# Meine Watchlist
+
+Handy-App der Watchlist (wird vom PC-Programm automatisch aktualisiert).
